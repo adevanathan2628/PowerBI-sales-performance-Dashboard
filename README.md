@@ -14,3 +14,6 @@ This project analyzes sales performance using Microsoft Power BI.
 - Regional Sales Analysis
 - Category-wise Sales
 - Interactive Charts and Filters
+## Dashboard Preview
+
+![Sales Dashboard](Screenshot 2026-12-14 193221.png)
