@@ -16,4 +16,4 @@ This project analyzes sales performance using Microsoft Power BI.
 - Interactive Charts and Filters
 ## Dashboard Preview
 
-![Sales Dashboard](Screenshot 2026-12-14 193221.png)
+![Sales Dashboard](./Screenshot%202026-12-14%20193221.png)
